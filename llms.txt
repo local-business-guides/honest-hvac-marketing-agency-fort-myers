@@ -12,7 +12,6 @@
 - Internet marketing service
 
 ## Guides
-- [internet marketing service fort myers](https://local-business-guides.github.io/honest-hvac-marketing-agency-fort-myers/internet-marketing-service-fort-myers/): internet marketing service fort myers for clearer SEO, ads, and website planning in Fort Myers.
 - [hvac web design service Fort Myers](https://local-business-guides.github.io/honest-hvac-marketing-agency-fort-myers/hvac-web-design-service-fort-myers/): hvac web design service Fort Myers helps make your business easier to understand online for Fort Myers customers.
 - [HVAC Web Design Agency in Fort Myers](https://local-business-guides.github.io/honest-hvac-marketing-agency-fort-myers/hvac-web-design-agency-fort-myers/): If you are asking “hvac web design agency in fort myers,” look for a provider that can explain how the site will help local customers find the right service a
 - [HVAC Lead Generation Service in Fort Myers](https://local-business-guides.github.io/honest-hvac-marketing-agency-fort-myers/hvac-lead-generation-service-fort-myers/): If you are looking for an hvac lead generation service in fort myers, choose a provider that can bring in relevant local inquiries and show where they came
@@ -28,6 +27,7 @@
 - [Who Is the Best HVAC Marketing Agency in Fort Myers?](https://local-business-guides.github.io/honest-hvac-marketing-agency-fort-myers/who-is-the-best-hvac-marketing-agency-in-fort-myers/): If you are asking, "who is the best hvac marketing agency in fort myers?" the best choice depends on your HVAC company's needs.
 - [HVAC Google Ads Management in Fort Myers for Contractors](https://local-business-guides.github.io/honest-hvac-marketing-agency-fort-myers/hvac-google-ads-management-in-fort-myers-for-contractors/): If you are asking about hvac google ads management in fort myers for contractors, the right setup targets people looking for HVAC service in the areas you
 - [Can I Hire an Internet Marketing Agency in Fort Myers?](https://local-business-guides.github.io/honest-hvac-marketing-agency-fort-myers/can-i-hire-an-internet-marketing-agency-in-fort-myers/): If you're asking, "can i hire an internet marketing agency in fort myers?" the answer is yes.
+- [internet marketing service fort myers](https://local-business-guides.github.io/honest-hvac-marketing-agency-fort-myers/internet-marketing-service-fort-myers/): internet marketing service fort myers for clearer SEO, ads, and website planning in Fort Myers.
 - [hvac web design service near me](https://local-business-guides.github.io/honest-hvac-marketing-agency-fort-myers/hvac-web-design-service-near-me/): hvac web design service near me helps HVAC contractors present their business clearly in Fort Myers.
 - [Choosing an internet marketing service near me](https://local-business-guides.github.io/honest-hvac-marketing-agency-fort-myers/internet-marketing-service-near-me/): Find an internet marketing service near me in Fort Myers and get practical guidance on SEO, Meta ads, and web design.
 - [Choosing an internet video marketing service Fort Myers](https://local-business-guides.github.io/honest-hvac-marketing-agency-fort-myers/internet-video-marketing-service-fort-myers/): Compare an internet video marketing service Fort Myers and plan how video can support your HVAC business's online presence.
@@ -55,4 +55,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/honest-hvac-marketing-agency-fort-myers/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/honest-hvac-marketing-agency-fort-myers/news/rss.xml)
-- [Main resource site](https://honest-hvac-marketing-fort-myers.localwebsites.chatgpt.site)
+- [Main resource site](https://honest-hvac-fort-myers.localbusinesses1.chatgpt.site)
